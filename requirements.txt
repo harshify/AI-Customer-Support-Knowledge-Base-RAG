@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-mistralai
+langchain-huggingface
+langchain_chroma
+chromadb
+gradio
+python-dotenv
+sentence-transformers
